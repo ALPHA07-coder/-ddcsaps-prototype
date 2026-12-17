@@ -1,2 +1,2 @@
-# -ddcsaps-prototype
+ddcsaps-prototype
 DDCSAPS Digital Document Certification SA – Version 3
